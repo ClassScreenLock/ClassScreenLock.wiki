@@ -1,1 +1,0 @@
-## 这里是CSL的弱点枚举库，如发现新的弱点，请发送邮件至 ClassScreenLock@outlook.com
